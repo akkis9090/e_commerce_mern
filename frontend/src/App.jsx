@@ -12,6 +12,7 @@ import AdminProducts from "./admin/AdminProducts";
 import AddProducts from "./admin/AddProducts";
 import EditProducts from "./admin/EditProducts";
 import Contact from "./pages/Contact";
+import AdminQuery from "./admin/AdminQuery";
 
 const App = () => {
   return (
@@ -29,6 +30,7 @@ const App = () => {
           <Route path="/admin/products" element={<AdminProducts />} />
           <Route path="/admin/addProducts" element={<AddProducts />} />
           <Route path="/admin/editProducts" element={<EditProducts />} />
+          <Route path="/admin/query" element={<AdminQuery />} />
         </Routes>
         <Footer />
       </BrowserRouter>

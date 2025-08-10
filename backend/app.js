@@ -9,5 +9,5 @@ app.use("/api", apiRouter);
 let port = 5000;
 // let port = 5000;
 app.listen(port, () => {
-  console.log("running 5000");
+  console.log(`Runing Server On http://localhost:${port}`);
 });

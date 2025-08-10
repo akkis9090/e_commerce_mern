@@ -12,6 +12,9 @@ const Slidebar = () => {
         <Link to={"/admin/products"} className="block hover:text-red-600">
           Manage Products
         </Link>
+        <Link to={"/admin/query"} className="block hover:text-red-600">
+          Manage Query's
+        </Link>
         <Link to={"/"} className="block text-red-600 hover:underline">
           Exit to Store
         </Link>
