@@ -76,7 +76,7 @@ const EditProducts = () => {
           />
           <div>
             <button className="bg-purple-500 text-white px-6 py-2 rounded hover:bg-purple-700 transition">
-              Add Product
+              Edit Product
             </button>
           </div>
         </form>
